@@ -13,3 +13,9 @@ el `.bat` usa un servidor local con Python como respaldo (necesita `index.html` 
 
 ## Catálogo de vinos
 Sanama Reserva a $15,00 la botella, pedidos con Eunice Vasquez: https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/vinos/
+
+## OTC CHV · Alta de Cliente SAP
+- **v24 integrado (Cobranzas / roles):** https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/otc-v24/
+- **v11 Comercial (ingreso de solicitudes):** https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/otc-v11/
+
+Estilo Liquid Glass. Los datos se guardan en el navegador de cada usuario (localStorage).
