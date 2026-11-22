@@ -19,3 +19,8 @@ Sanama Reserva a $15,00 la botella, pedidos con Eunice Vasquez: https://jhonnyva
 - **v11 Comercial (ingreso de solicitudes):** https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/otc-v11/
 
 Estilo Liquid Glass. Los datos se guardan en el navegador de cada usuario (localStorage).
+
+## Asistente RRHH · Portal Personas
+Asistente de RRHH (chat + Biblioteca de 332 preguntas), en un solo archivo y adaptado al celular:
+https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/asistente-rrhh/
+En el celular: abrir el enlace y elegir «Agregar a pantalla de inicio» para usarlo como app.
