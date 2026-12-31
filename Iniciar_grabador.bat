@@ -9,7 +9,7 @@ color 0A
 cd /d "%~dp0"
 
 :: Pagina publica (GitHub Pages). El invitado entra aqui, sin ngrok.
-set "PUBLICA=https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/"
+set "PUBLICA=https://jhonnyvasquez240973-coder.github.io/v-canjes/"
 
 echo ========================================================
 echo   INICIANDO MI GRABADOR v3 (videollamada + chat)
