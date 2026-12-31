@@ -24,3 +24,11 @@ Estilo Liquid Glass. Los datos se guardan en el navegador de cada usuario (local
 Asistente de RRHH (chat + Biblioteca de 332 preguntas), en un solo archivo y adaptado al celular:
 https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/asistente-rrhh/
 En el celular: abrir el enlace y elegir «Agregar a pantalla de inicio» para usarlo como app.
+
+
+## Sistema de Aprobación de Canjes CHV
+- **Formulario de solicitud y seguimiento:** https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/canjes/CHV_canje-aprobaciones.html
+- **Receptor (aprobadores):** https://jhonnyvasquez240973-coder.github.io/tuusuario.github.io/canjes/CHV_CANJE_Receptor.html
+
+Los dos archivos deben quedar en la misma carpeta y con el mismo nombre (los enlaces de los correos dependen de eso).
+Los datos se guardan en el navegador de cada usuario; el canje viaja a cada aprobador dentro del enlace de su correo.
